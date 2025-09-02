@@ -410,7 +410,7 @@ def run_full_demo(api_key: str):
 
 if __name__ == "__main__":
     # You need to set your OpenAI API key here
-    API_KEY = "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"
+    API_KEY = "your-openai-api-key-here"  # Replace with your actual API key
     
     # Run the full demonstration
     results = run_full_demo(API_KEY)
